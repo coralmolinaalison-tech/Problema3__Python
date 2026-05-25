@@ -1,5 +1,9 @@
 # Nombre del estudiante: Alisson Coral Molina
-# Problema 3: Control de Inventario en Python
+# Grupo: 213022_556
+# Programa: Ingeniería de Sistemas
+# Código Fuente: Autoría propia
+
+# Problema 3: Inventario y reposición de productos
 
 # Matriz del inventario
 inventario = [
